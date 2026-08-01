@@ -1,0 +1,18 @@
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables
+.env
+.env.local
+
+# Node dependencies & build artifacts
+node_modules/
+dist/
+.vercel/
+
+# Virtual environments
+venv/
+ENV/
+env/

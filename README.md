@@ -110,6 +110,3 @@ A sleek, responsive dark-themed Hangman web application built with a **Python Fl
 ## 📜 License
 
 Distributed under the MIT License. See `LICENSE` for details.
-<img width="749" height="473" alt="Screenshot 2026-08-01 005322" src="https://github.com/user-attachments/assets/68c1bbeb-9cb1-4fc1-af1a-c72beeb3bcd2" />
-<img width="736" height="458" alt="Screenshot 2026-08-01 005355" src="https://github.com/user-attachments/assets/0dea8170-343c-4075-a3e3-ac9ea30415ac" />
-<img width="946" height="562" alt="Screenshot 2026-08-01 005124" src="https://github.com/user-attachments/assets/d8b90b79-b4b9-4543-9414-260442a0c309" />
